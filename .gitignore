@@ -1,0 +1,23 @@
+# Ignore large model files
+*.pt
+*.pth
+
+# Ignore training runs and detection results
+runs/
+test_results/
+
+# Ignore videos
+*.mp4
+
+# Ignore Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Ignore data files
+*.csv
+*.json
+
+# Ignore dataset directories (add these if you have them)
+# dataset/
+# handgun_knife_dataset/
